@@ -3,10 +3,11 @@ Debeauty é uma plataforma web que te conecta aos mais diversos serviços e prof
 
 
 # Tecnologias
+[]!
 
 # Documentação
 [Diagrama de Classes](https://github.com/gabriel-py/debeauty/wiki/Diagrama-de-Classes)
 
-[Diagrama de Sequência](https://github.com/gabriel-py/debeauty/wiki/Diagrama-de-Sequencia)
+[Diagrama de Sequência](https://github.com/gabriel-py/debeauty/wiki/Diagrama-de-Sequ%C3%AAncia)
 
 [Diagrama de Implementação](https://github.com/gabriel-py/debeauty/wiki/Diagrama-de-Implementacao)
