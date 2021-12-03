@@ -3,7 +3,7 @@ Debeauty é uma plataforma web que te conecta aos mais diversos serviços e prof
 
 
 # Tecnologias
-[]!
+
 
 # Documentação
 [Diagrama de Classes](https://github.com/gabriel-py/debeauty/wiki/Diagrama-de-Classes)
