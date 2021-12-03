@@ -1,0 +1,1 @@
+![](https://github.com/gabriel-py/debeauty/blob/main/diagrama_sequencia.png)
