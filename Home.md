@@ -5,7 +5,7 @@ Debeauty é uma plataforma web que te conecta aos mais diversos serviços e prof
 
 
 # Tecnologias
-<img src="https://img.shields.io/static/v1?label=<LABEL>&message=<MESSAGE>&color=#fe7d37&style=<STYLE>&logo=<LOGO>"/>
+<img src="https://img.shields.io/static/v1?label=<LABEL>&message=<MESSAGE>&color=fe7d37&style=<STYLE>&logo=<LOGO>"/>
 
 # Documentação
 [Diagrama de Classes](https://github.com/gabriel-py/debeauty/wiki/Diagrama-de-Classes)
