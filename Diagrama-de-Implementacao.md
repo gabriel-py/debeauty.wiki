@@ -1,0 +1,1 @@
+![](file:///home/joaoqueiroga/Implanta%C3%A7%C3%A3o%20debeauty.jpg)
