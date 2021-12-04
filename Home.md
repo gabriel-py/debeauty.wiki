@@ -5,7 +5,10 @@ Debeauty é uma plataforma web que te conecta aos mais diversos serviços e prof
 
 
 # Tecnologias
-
+* HTML
+* CSS
+* JavaScript
+* Python (framework Django)
 
 # Documentação
 [Diagrama de Classes](https://github.com/gabriel-py/debeauty/wiki/Diagrama-de-Classes)
